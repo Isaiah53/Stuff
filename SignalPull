@@ -1,0 +1,7 @@
+git clone https://github.com/mattsta/signal-backup
+pip3 install -r requirements.txt
+cd signal-backup
+rsync -avz "/Users/$(whoami)/Library/Application Support/Signal" Signal-Archive
+cd Signal-Archive
+python3 ../scab.py
+open myConversations.html
